@@ -10,6 +10,7 @@
 - [h5i-db](https://github.com/Koukyosyumei/h5i-db): High-performance time-series database and backtesting engine with an `h5i-app`-based web interface.
 - [ai-town](https://github.com/nocompiler-dev/ai-town-rust): [AI Town](https://github.com/a16z-infra/ai-town) rebuilt in Rust with h5i-app
 - [Hirameki Maze](https://kininarunote34.com/games/play/maze/): A box-pushing maze puzzle whose generated levels are formally checked to be solvable.
+- [h5i-app-shortener](https://github.com/i-akali/h5i-app-shortener): A link shortener with Lean 4 proofs that slugs stay unique for every order in which requests commit, and that only a link's owner can retarget or delete it.
 
 ## Benchmarks
 
